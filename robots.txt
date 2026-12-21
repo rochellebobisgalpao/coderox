@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rochellebobisgalpao.github.io/coderox/sitemap.xml
