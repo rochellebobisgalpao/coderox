@@ -1,290 +1,401 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rochelle B Galpao - Portfolio</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!-- SEO Meta Tags -->
+    <title>Rochelle B Galpao - Front-End Developer Portfolio</title>
+    <meta name="description" content="Rochelle B Galpao - Front-End Developer portfolio showcasing web development, UI/UX design, and graphic design services. IT student at Pangasinan State University.">
+    <meta name="keywords" content="front-end developer, web development, UI/UX design, graphic design, portfolio, Rochelle Galpao">
+    <meta name="author" content="Rochelle B Galpao">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://rochellebobisgalpao.github.io/coderox/">
+    <meta name="theme-color" content="#1f242d">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rochelle B Galpao - Front-End Developer Portfolio">
+    <meta property="og:description" content="Professional portfolio of Rochelle B Galpao, IT student specializing in Web and Mobile Application Development.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rochellebobisgalpao.github.io/coderox/">
+    <meta property="og:image" content="https://rochellebobisgalpao.github.io/coderox/profile.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rochelle B Galpao - Front-End Developer Portfolio">
+    <meta name="twitter:description" content="Professional portfolio of Rochelle B Galpao, IT student specializing in Web and Mobile Application Development.">
+    
+    <!-- Security -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com https://unpkg.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; base-uri 'self'; form-action 'self'">
+    
+    <!-- Icons -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f242d'/%3E%3Ctext x='50' y='69' font-size='56' text-anchor='middle' fill='%237cf03d' font-family='Arial' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rochelle B Galpao",
+        "jobTitle": "Front-End Developer",
+        "url": "https://rochellebobisgalpao.github.io/coderox/",
+        "email": "rochellebobisgalpao@gmail.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Urbiztondo",
+            "addressRegion": "Pangasinan",
+            "addressCountry": "Philippines"
+        },
+        "sameAs": [
+            "https://www.facebook.com/rchllbglp/",
+            "https://github.com/rochellebobisgalpao",
+            "https://www.instagram.com/igroxy_/"
+        ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Scroll Progress Bar -->
+    <div class="progress-bar" id="scroll-progress"></div>
 
+    <!-- Skip to Content -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
     <header>
-        <a href="#" class="logo">CODEROX</a>
-        <nav class="nav">
+        <a href="#" class="logo" aria-label="Home">CODEROX</a>
+        
+        <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
             <a href="#home" class="active menu-link">Home</a>
             <a href="#services" class="menu-link">Services</a>
+            <a href="#projects" class="menu-link">Projects & Certificates</a>
             <a href="#resume" class="menu-link">Resume</a>
             <a href="#contact" class="menu-link">Contact</a>
         </nav>
-        <div class="menu-toggle" id="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
+        
+        <div class="header-controls">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                <i class='bx bx-moon'></i>
+            </button>
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </header>
 
-    <!-- Home Section -->
-    <section id="home" class="home">
-        <div class="home-detail">
-            <h1>Hi! I'm <span>Rochelle B. Galpao</span></h1>
-            <h2>I'm a Front-End Developer</h2>
-            <p>I am attending Pangasinan State University San Carlos Campus and I'm taking Bachelor of Science in Information Technology major in Web and Mobile Application.</p>
-            <div class="btn-sci">
-                <a href="#" class="button" id="download-cv">Download CV</a>
-                <a href="#contact" class="button secondary" id="hire-me">Hire Me</a>
-                <div class="sci">
-                    <a href="https://www.facebook.com/roxnsx/" target="_blank" aria-label="Facebook"><i class='bx bxl-facebook-circle'></i></a>
-                    <a href="https://github.com/rochellebobisgalpao" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                    <a href="https://www.instagram.com/rxxwii_/" target="_blank" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
-                    <a href="mailto:rochellebobisgalpao@gmail.com" aria-label="Email"><i class='bx bx-envelope'></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="image-img">
-            <div class="img-box">
-                <div class="img-item">
-                    <img src="profile.jpg" alt="Profile image of Rochelle B Galpao" onerror="this.src='https://via.placeholder.com/400x400?text=Rochelle+Galpao'">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <h1 class="heading">My <span>Services</span></h1>
-        <div class="services-container">
-            <div class="services-box">
-                <div class="icon">
-                    <i class='bx bx-code-alt'></i>
-                </div>
-                <h3>Web Development</h3>
-                <p>I specialize in building responsive, modern websites that prioritize user experience and performance. With proficiency in HTML, CSS, JavaScript, and frameworks like React.</p>
-                <button class="service-btn" data-service="web-development">Learn More</button>
-            </div>
-
-            <div class="services-box">
-                <div class="icon">
-                    <i class='bx bxs-paint'></i>
-                </div>
-                <h3>UI/UX Design</h3>
-                <p>I offer end-to-end UI/UX design services, including user research, wireframing, prototyping, and visual design. With a deep understanding of user needs.</p>
-                <button class="service-btn" data-service="ui-ux-design">Learn More</button>
-            </div>
-
-            <div class="services-box">
-                <div class="icon">
-                    <i class='bx bx-palette'></i>
-                </div>
-                <h3>Graphic Design</h3>
-                <p>My graphic design process is built around collaboration and creativity. I focus on understanding your brands values and goals to produce designs that stand out.</p>
-                <button class="service-btn" data-service="graphic-design">Learn More</button>
-            </div>
-
-            <div class="services-box">
-                <div class="icon">
-                    <i class='bx bx-trending-up'></i>
-                </div>
-                <h3>SEO Optimization</h3>
-                <p>I offer comprehensive SEO services, including keyword research, on-page optimization, link building, content strategy, and performance analysis.</p>
-                <button class="service-btn" data-service="seo">Learn More</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume">
-        <h2 class="heading">My <span>Resume</span></h2>
-        <div class="resume-container">
-            <div class="resume-box">
-                <h3>Why Hire Me?</h3>
-                <p class="desc">I bring a strong foundation in networking and web application development, paired with a creative approach to designing user-friendly interfaces that deliver exceptional user experiences.</p>
-                <div class="resume-buttons">
-                    <button class="resume-btn active" data-target="experience">Experience</button>
-                    <button class="resume-btn" data-target="education">Education</button>
-                    <button class="resume-btn" data-target="skills">Skills</button>
-                    <button class="resume-btn" data-target="about">About Me</button>
-                </div>
-            </div>
-
-            <div class="resume-content">
-                <!-- Experience Tab -->
-                <div class="resume-detail active" id="experience">
-                    <h3 class="sub-heading">My <span>Experience</span></h3>
-                    <h2 class="desc">Currently building my experience through personal projects and academic work.</h2>
-                    <div class="experience-item">
-                        <h5>Freelance Web Developer</h5>
-                        <p class="date">2023 - Present</p>
-                        <p>Creating responsive websites for small businesses and personal projects using modern web technologies like HTML5, CSS3, JavaScript, and React.</p>
-                    </div>
-                    <div class="experience-item">
-                        <h5>Student Developer</h5>
-                        <p class="date">2022 - 2023</p>
-                        <p>Developed various web applications as part of academic curriculum and personal learning projects. Collaborated with team members on full-stack development projects.</p>
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Home Section -->
+        <section id="home" class="home">
+            <div class="home-detail">
+                <h1>Hi! I'm <span>Rochelle B. Galpao</span></h1>
+                <h2 id="typing-text">Front-End Developer</h2>
+                <p>I am attending Pangasinan State University San Carlos Campus and I'm taking Bachelor of Science in Information Technology major in Web and Mobile Application.</p>
+                
+                <div class="btn-sci">
+                    <a href="#" class="button" id="download-cv" aria-label="Download CV">Download CV</a>
+                    <a href="#contact" class="button secondary" id="hire-me">Hire Me</a>
+                    <div class="sci" role="group" aria-label="Social media links">
+                        <a href="https://www.facebook.com/rchllbglp/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class='bx bxl-facebook-circle' aria-hidden="true"></i></a>
+                        <a href="https://github.com/rochellebobisgalpao" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github' aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/igroxy_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram' aria-hidden="true"></i></a>
+                        <a href="mailto:rochellebobisgalpao@gmail.com" aria-label="Email"><i class='bx bx-envelope' aria-hidden="true"></i></a>
                     </div>
                 </div>
+            </div>
+            
+            <div class="image-img">
+                <div class="img-box">
+                    <div class="img-item">
+                        <img src="profile.jpg" alt="Rochelle B Galpao - Front-End Developer" width="768" height="1024" fetchpriority="high">
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <!-- Education Tab -->
-                <div class="resume-detail" id="education">
-                    <h3 class="sub-heading">My <span>Education</span></h3>
-                    <div class="education-item">
-                        <h5>Pangasinan State University - San Carlos Campus</h5>
-                        <p class="date">2024 - Present</p>
-                        <p>Bachelor of Science in Information Technology<br>Major in Web and Mobile Application Development</p>
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <h2 class="heading">My <span>Services</span></h2>
+            <div class="services-container">
+                <div class="services-box">
+                    <div class="icon">
+                        <i class='bx bx-code-alt' aria-hidden="true"></i>
                     </div>
-                    <div class="education-item">
-                        <h5>Real National High School</h5>
-                        <p class="date">2019 - 2021</p>
-                        <p>Senior High School - Information and Communications Technology Strand</p>
+                    <h3>Web Development</h3>
+                    <p>I specialize in building responsive, modern websites that prioritize user experience and performance. With proficiency in HTML, CSS, JavaScript, and frameworks like React.</p>
+                    <button class="service-btn" data-service="web-development" aria-label="Learn more about Web Development">Learn More</button>
+                </div>
+
+                <div class="services-box">
+                    <div class="icon">
+                        <i class='bx bxs-paint' aria-hidden="true"></i>
                     </div>
-                    <div class="education-item">
-                        <h5>Real National High School</h5>
-                        <p class="date">2016 - 2019</p>
-                        <p>Junior High School - Secondary Education</p>
+                    <h3>UI/UX Design</h3>
+                    <p>I offer end-to-end UI/UX design services, including user research, wireframing, prototyping, and visual design. With a deep understanding of user needs.</p>
+                    <button class="service-btn" data-service="ui-ux-design" aria-label="Learn more about UI/UX Design">Learn More</button>
+                </div>
+
+                <div class="services-box">
+                    <div class="icon">
+                        <i class='bx bx-palette' aria-hidden="true"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>My graphic design process is built around collaboration and creativity. I focus on understanding your brands values and goals to produce designs that stand out.</p>
+                    <button class="service-btn" data-service="graphic-design" aria-label="Learn more about Graphic Design">Learn More</button>
+                </div>
+
+                <div class="services-box">
+                    <div class="icon">
+                        <i class='bx bx-trending-up' aria-hidden="true"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>I offer comprehensive SEO services, including keyword research, on-page optimization, link building, content strategy, and performance analysis.</p>
+                    <button class="service-btn" data-service="seo" aria-label="Learn more about SEO Optimization">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="heading">My <span>Projects</span></h2>
+            <div class="projects-container">
+                <!-- Add one project-card per real project: duplicate this block, then change the title, text, tech, and links. -->
+                <div class="project-card">
+                    <div class="project-image project-placeholder" aria-hidden="true">
+                        <i class='bx bx-code-alt'></i>
+                        <div class="project-overlay">
+                            <span class="project-tech">HTML, CSS, JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>CODEROX Portfolio</h3>
+                        <p>Responsive portfolio with dark/light mode, keyboard-friendly navigation, and a working contact form. This is the site you are viewing.</p>
+                        <div class="project-links">
+                            <a href="https://rochellebobisgalpao.github.io/coderox/" class="button small">Live Demo</a>
+                            <a href="https://github.com/rochellebobisgalpao/coderox" target="_blank" rel="noopener noreferrer" class="button small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume">
+            <h2 class="heading">My <span>Resume</span></h2>
+            <div class="resume-container">
+                <div class="resume-box">
+                    <h3>Why Hire Me?</h3>
+                    <p class="desc">I bring a strong foundation in networking and web application development, paired with a creative approach to designing user-friendly interfaces that deliver exceptional user experiences.</p>
+
+                    <div class="resume-buttons" role="tablist" aria-label="Resume sections">
+                        <button class="resume-btn active" role="tab" data-target="experience" aria-label="View experience">Experience</button>
+                        <button class="resume-btn" role="tab" data-target="education" aria-label="View education">Education</button>
+                        <button class="resume-btn" role="tab" data-target="skills" aria-label="View skills">Skills</button>
+                        <button class="resume-btn" role="tab" data-target="about" aria-label="View about me">About Me</button>
                     </div>
                 </div>
 
-                <!-- Skills Tab -->
-                <div class="resume-detail" id="skills">
-                    <h3 class="sub-heading">My <span>Skills</span></h3>
-                    <div class="skills-container">
-                        <div class="skill-category">
-                            <h5>Technical Skills</h5>
-                            <div class="skill-item">
-                                <span>HTML5 & CSS3</span>
-                                <div class="skill-bar"><div class="skill-level" data-width="90"></div></div>
+                <div class="resume-content">
+                    <!-- Experience Tab -->
+                    <div class="resume-detail active" role="tabpanel" id="experience">
+                        <h3 class="sub-heading">My <span>Experience</span></h3>
+                        <p class="desc">Currently building my experience through personal projects and academic work.</p>
+                        <div class="experience-item">
+                            <h5>Freelance Web Developer</h5>
+                            <p class="date">2023 - Present</p>
+                            <p>Creating responsive websites for small businesses and personal projects using modern web technologies like HTML5, CSS3, JavaScript, and React.</p>
+                        </div>
+                        <div class="experience-item">
+                            <h5>Student Developer</h5>
+                            <p class="date">2022 - 2023</p>
+                            <p>Developed various web applications as part of academic curriculum and personal learning projects. Collaborated with team members on full-stack development projects.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Tab -->
+                    <div class="resume-detail" role="tabpanel" id="education">
+                        <h3 class="sub-heading">My <span>Education</span></h3>
+                        <div class="education-item">
+                            <h5>Pangasinan State University - San Carlos Campus</h5>
+                            <p class="date">2022 - Present</p>
+                            <p>Bachelor of Science in Information Technology<br>Major in Web and Mobile Application Development</p>
+                        </div>
+                        <div class="education-item">
+                            <h5>Real National High School</h5>
+                            <p class="date">2020 - 2022</p>
+                            <p>Senior High School - Humanities and Social Sciences Strand</p>
+                        </div>
+                        <div class="education-item">
+                            <h5>Real Elementary School</h5>
+                            <p class="date">2015 - 2016</p>
+                            <p>Elementary School - Primary Education</p>
+                        </div>
+                    </div>
+
+                    <!-- Skills Tab -->
+                    <div class="resume-detail" role="tabpanel" id="skills">
+                        <h3 class="sub-heading">My <span>Skills</span></h3>
+                        <div class="skills-container">
+                            <div class="skill-category">
+                                <h5>Technical Skills</h5>
+                                <div class="skill-item">
+                                    <span>HTML5 & CSS3</span>
+                                    <div class="skill-bar"><div class="skill-level" data-width="90"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <span>JavaScript (ES6+)</span>
+                                    <div class="skill-bar"><div class="skill-level" data-width="85"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <span>React.js</span>
+                                    <div class="skill-bar"><div class="skill-level" data-width="75"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <span>Responsive Design</span>
+                                    <div class="skill-bar"><div class="skill-level" data-width="90"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <span>UI/UX Design</span>
+                                    <div class="skill-bar"><div class="skill-level" data-width="80"></div></div>
+                                </div>
                             </div>
-                            <div class="skill-item">
-                                <span>JavaScript (ES6+)</span>
-                                <div class="skill-bar"><div class="skill-level" data-width="85"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span>React.js</span>
-                                <div class="skill-bar"><div class="skill-level" data-width="75"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span>Responsive Design</span>
-                                <div class="skill-bar"><div class="skill-level" data-width="90"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <span>UI/UX Design</span>
-                                <div class="skill-bar"><div class="skill-level" data-width="80"></div></div>
-                            </div>
-                        </div>
-                        <div class="skill-category">
-                            <h5>Soft Skills</h5>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Team Collaboration</span>
-                                <span class="skill-tag">Problem Solving</span>
-                                <span class="skill-tag">Communication</span>
-                                <span class="skill-tag">Time Management</span>
-                                <span class="skill-tag">Creativity</span>
-                                <span class="skill-tag">Adaptability</span>
-                                <span class="skill-tag">Critical Thinking</span>
-                                <span class="skill-tag">Leadership</span>
+                            <div class="skill-category">
+                                <h5>Soft Skills</h5>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Team Collaboration</span>
+                                    <span class="skill-tag">Problem Solving</span>
+                                    <span class="skill-tag">Communication</span>
+                                    <span class="skill-tag">Time Management</span>
+                                    <span class="skill-tag">Creativity</span>
+                                    <span class="skill-tag">Adaptability</span>
+                                    <span class="skill-tag">Critical Thinking</span>
+                                    <span class="skill-tag">Leadership</span>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- About Me Tab -->
-                <div class="resume-detail" id="about">
-                    <h3 class="sub-heading">About <span>Me!</span></h3>
-                    <h2 class="desc">Welcome to my portfolio! I am a dedicated IT student passionate about creating digital solutions that make a difference in people's lives.I believe in the power of technology to transform ideas into reality. With a strong foundation in web development and design, I'm committed to delivering high-quality work that exceeds expectations. I constantly strive to learn new technologies and stay updated with the latest industry trends.
-                    When I'm not coding, you can find me exploring new technologies, working on personal projects, reading tech blogs, or continuously learning to improve my skills. I enjoy collaborating with others and believe that the best solutions come from teamwork and creative thinking.</h2>
-                    <div class="personal-info">
-                        <div class="info-item">
-                            <strong>Location:</strong> Urbiztondo, Pangasinan, Philippines
+                    <!-- About Me Tab -->
+                    <div class="resume-detail" role="tabpanel" id="about">
+                        <h3 class="sub-heading">About <span>Me!</span></h3>
+                        <p class="desc">Welcome to my portfolio! I am a dedicated IT student passionate about creating digital solutions that make a difference in people's lives.I believe in the power of technology to transform ideas into reality. With a strong foundation in web development and design, I'm committed to delivering high-quality work that exceeds expectations. I constantly strive to learn new technologies and stay updated with the latest industry trends.
+                        When I'm not coding, you can find me exploring new technologies, working on personal projects, reading tech blogs, or continuously learning to improve my skills. I enjoy collaborating with others and believe that the best solutions come from teamwork and creative thinking.</p>
+                        <div class="personal-info">
+                            <div class="info-item">
+                                <strong>Location:</strong> Urbiztondo, Pangasinan, Philippines
+                            </div>
+                            <div class="info-item">
+                                <strong>Email:</strong> rochellebobisgalpao@gmail.com
+                            </div>
+                            <div class="info-item">
+                                <strong>Phone:</strong> (+63) 9922349306
+                            </div>                                                
                         </div>
-                        <div class="info-item">
-                            <strong>Email:</strong> rochellebobisgalpao@gmail.com
-                        </div>
-                        <div class="info-item">
-                            <strong>Phone:</strong> (+63) 9922349306
-                        </div>                                                
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <h1 class="heading">Contact <span>Me</span></h1>
-        <div class="contact-container">
-            <div class="contact-box">
-                <h3>Let's Work Together</h3>
-                <p class="desc">I am always open to new opportunities, whether it's for personal projects, collaborations, or professional endeavors. Let's create something amazing together!</p>
-                <div class="contact-detail">
-                    <i class='bx bxs-phone'></i>
-                    <div class="detail">
-                        <p>Phone Number</p>
-                        <p>(+63) 9922349306</p>
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="heading">Contact <span>Me</span></h2>
+            <div class="contact-container">
+                <div class="contact-box">
+                    <h3>Let's Work Together</h3>
+                    <p class="desc">I am always open to new opportunities, whether it's for personal projects, collaborations, or professional endeavors. Let's create something amazing together!</p>
+                    <div class="contact-detail">
+                        <i class='bx bxs-phone' aria-hidden="true"></i>
+                        <div class="detail">
+                            <p>Phone Number</p>
+                            <p>(+63) 9922349306</p>
+                        </div>
                     </div>
+                    <div class="contact-detail">
+                        <i class='bx bxs-envelope' aria-hidden="true"></i>
+                        <div class="detail">
+                            <p>Email Address</p>
+                            <p>rochellebobisgalpao@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class='bx bxs-map' aria-hidden="true"></i>
+                        <div class="detail">
+                            <p>Location</p>
+                            <p>Urbiztondo, Pangasinan, Philippines</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class='bx bxs-time' aria-hidden="true"></i>
+                        <div class="detail">
+                            <p>Availability</p>
+                            <p>Available for Freelance Projects</p>
+                        </div>
+                    </div>                
                 </div>
-                <div class="contact-detail">
-                    <i class='bx bxs-envelope'></i>
-                    <div class="detail">
-                        <p>Email Address</p>
-                        <p>rochellebobisgalpao@gmail.com</p>
-                    </div>
-                </div>
-                <div class="contact-detail">
-                    <i class='bx bxs-map'></i>
-                    <div class="detail">
-                        <p>Location</p>
-                        <p>Urbiztondo, Pangasinan, Philippines</p>
-                    </div>
-                </div>
-                <div class="contact-detail">
-                    <i class='bx bxs-time'></i>
-                    <div class="detail">
-                        <p>Availability</p>
-                        <p>Available for Freelance Projects</p>
-                    </div>
-                </div>                
-            </div>
 
-            <div class="contact-box">
-                <form id="contact-form">
-                    <h3 class="sub-heading">Send a <span>Message</span></h3>
-                    <div class="field-box">
-                        <div class="input-group">
-                            <input type="text" id="fullname" placeholder="Your Full Name" required>
+                <div class="contact-box">
+                    <form id="contact-form" aria-label="Contact form">
+                        <h3 class="sub-heading">Send a <span>Message</span></h3>
+                        <div class="field-box">
+                            <div class="input-group">
+                                <label for="fullname" class="sr-only">Your Full Name</label>
+                                <input type="text" id="fullname" name="name" autocomplete="name" placeholder="Your Full Name" required aria-required="true">
+                            </div>
+                            <div class="input-group">
+                                <label for="email" class="sr-only">Your Email Address</label>
+                                <input type="email" id="email" name="email" autocomplete="email" placeholder="Your Email Address" required aria-required="true">
+                            </div>
+                            <div class="input-group">
+                                <label for="phone" class="sr-only">Your Phone Number</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Your Phone Number (Optional)">
+                            </div>
+                            <div class="input-group full-width">
+                                <label for="subject" class="sr-only">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Subject" required aria-required="true">
+                            </div>
+                            <div class="input-group full-width">
+                                <label for="message" class="sr-only">Your Message</label>
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required aria-required="true"></textarea>
+                            </div>
                         </div>
-                        <div class="input-group">
-                            <input type="email" id="email" placeholder="Your Email Address" required>
-                        </div>
-                        <div class="input-group">
-                            <input type="tel" id="phone" placeholder="Your Phone Number (Optional)">
-                        </div>
-                        <div class="input-group full-width">
-                            <input type="text" id="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="input-group full-width">
-                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                    </div>
-                    <button type="submit" class="btn">Send Message</button>
-                    <div id="form-message"></div>
-                </form>
+                        <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <button type="submit" class="btn">Send Message</button>
+                        <div id="form-message" role="alert"></div>
+                    </form>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p>&copy; 2024 Rochelle B Galpao. All Rights Reserved. | Built with by CODEROX</p>
-            <div class="footer-sci">
-                <a href="https://www.facebook.com/roxnsx/" target="_blank"><i class='bx bxl-facebook-circle'></i></a>
-                <a href="https://github.com/rochellebobisgalpao" target="_blank"><i class='bx bxl-github'></i></a>
-                <a href="https://www.instagram.com/rxxwii_/" target="_blank"><i class='bx bxl-instagram'></i></a>
-                <a href="mailto:rochellebobisgalpao@gmail.com"><i class='bx bx-envelope'></i></a>
+            <p>&copy; <span id="year">2026</span> Rochelle B Galpao. All Rights Reserved. | Built with ❤️ by CODEROX</p>
+            <div class="footer-sci" role="group" aria-label="Social media links">
+                <a href="https://www.facebook.com/rchllbglp/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class='bx bxl-facebook-circle' aria-hidden="true"></i></a>
+                <a href="https://github.com/rochellebobisgalpao" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github' aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/rxxwii_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram' aria-hidden="true"></i></a>
+                <a href="mailto:rochellebobisgalpao@gmail.com" aria-label="Email"><i class='bx bx-envelope' aria-hidden="true"></i></a>
             </div>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class='bx bx-chevron-up' aria-hidden="true"></i>
+    </button>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
 </body>
