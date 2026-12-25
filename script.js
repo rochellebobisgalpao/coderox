@@ -240,60 +240,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ==========================================
-    // 11. DOWNLOAD CV
-    // ==========================================
-    const downloadCvButton = document.getElementById('download-cv');
-    if (downloadCvButton) {
-        downloadCvButton.addEventListener('click', (e) => {
-            e.preventDefault();
-            
-            const cvContent = `ROCHELLE B GALPAO
-Front-End Developer
-
-CONTACT
-Email: rochellebobisgalpao@gmail.com
-Phone: (+63) 9922349306
-Location: Urbiztondo, Pangasinan, Philippines
-
-EDUCATION
-Pangasinan State University - San Carlos Campus (2024 - Present)
-Bachelor of Science in Information Technology, Major in Web and Mobile Application Development
-
-Real National High School (2019 - 2021)
-Senior High School - Information and Communications Technology Strand
-
-SKILLS
-- HTML5 & CSS3 (90%)
-- JavaScript ES6+ (85%)
-- React.js (75%)
-- Responsive Design (90%)
-- UI/UX Design (80%)
-- Team Collaboration, Problem Solving, Communication
-
-EXPERIENCE
-Freelance Web Developer (2023 - Present)
-- Creating responsive websites for small businesses and personal projects
-
-Student Developer (2022 - 2023)
-- Developed web applications for academic projects
-- Collaborated on team-based development projects
-`;
-            
-            const blob = new Blob([cvContent], { type: 'text/plain' });
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'Rochelle_Galpao_CV.txt';
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            URL.revokeObjectURL(url);
-            
-            showNotification('CV download started! Thank you for your interest.', 'success');
-        });
-    }
-
-    // ==========================================
     // 12. HIRE ME BUTTON
     // ==========================================
     const hireMeButton = document.getElementById('hire-me');
